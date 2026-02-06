@@ -10,6 +10,45 @@ An interactive, fully functional web application for analyzing app usage data ac
 
 This project demonstrates how to transform static Excel/CSV data into a dynamic, interactive web application that anyone can use to explore and understand their data through beautiful visualizations and insights.
 
+## 💬 Original Prompt
+
+This application was generated using the following prompt/requirements:
+
+```
+EXCEL → INTERACTIVE DATA APP
+The Journey: "I can make a app that anyone can use?"
+What to build:
+
+* Use Cursor to create fully functional app using any stack
+* Learn: Sliders, dropdowns, filters, real-time charts
+also generate, download pdf with all charts and everything
+
+USE CASE: App Usage Analytics (Across Many Users) we have data that has many popular used apps data which should draw some meaningful, interesting, fun insights and some charts, pie or visual elements
+```
+
+**Key Requirements from the Prompt:**
+- ✅ Transform Excel/CSV data into an interactive web app
+- ✅ Implement sliders, dropdowns, and filters
+- ✅ Create real-time charts that update with filters
+- ✅ Generate and download PDF reports with all charts
+- ✅ Focus on App Usage Analytics across many users
+- ✅ Provide meaningful, interesting, and fun insights
+- ✅ Include various chart types (pie charts, bar charts, line charts, heatmaps)
+- ✅ Make it accessible - "anyone can use"
+
+### 📋 Prompt Requirements → Implementation Mapping
+
+| Requirement | Implementation |
+|------------|----------------|
+| **"Use Cursor to create fully functional app"** | Built using Streamlit framework for rapid web app development |
+| **"Sliders, dropdowns, filters"** | ✅ Date range picker, category/region/age/device dropdowns, usage minutes slider |
+| **"Real-time charts"** | ✅ All 7 chart types update instantly when filters change using Plotly |
+| **"Generate, download PDF with all charts"** | ✅ Complete PDF report generation with ReportLab including all visualizations |
+| **"App Usage Analytics (Across Many Users)"** | ✅ Analyzes 80k+ rows of multi-user app usage data |
+| **"Meaningful, interesting, fun insights"** | ✅ Auto-generated insights showing popular apps, peak days, demographics, regional patterns |
+| **"Charts, pie or visual elements"** | ✅ 7 different visualization types: pie charts, bar charts, line charts, heatmaps |
+| **"Anyone can use"** | ✅ Intuitive UI with sidebar filters, no coding required to use |
+
 ## ✨ Features
 
 ### 🎛️ Interactive Filters
